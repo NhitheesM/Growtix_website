@@ -2,10 +2,10 @@ export function OrganizationJsonLd() {
     const jsonLd = {
         '@context': 'https://schema.org',
         '@type': 'Organization',
-        name: 'Speedocode Systems',
+        name: 'Growtix by Speedocode Systems',
         url: 'https://speedocodesystems.online',
         logo: 'https://speedocodesystems.online/favicon.svg',
-        description: 'We build premium software solutions that transform businesses. Websites, Mobile Apps, Automation, and Blockchain development.',
+        description: 'Shopify Growth Operators — We build and operate full-funnel growth engines for Shopify brands. Ads, CRO, and retention systems that scale revenue profitably.',
         sameAs: [],
         contactPoint: {
             '@type': 'ContactPoint',
@@ -13,10 +13,10 @@ export function OrganizationJsonLd() {
             contactType: 'customer service',
         },
         serviceType: [
-            'Website Development',
-            'Mobile App Development',
-            'Business Automation',
-            'Blockchain Development',
+            'Shopify Growth Operations',
+            'Meta & Google Ads Management',
+            'Conversion Rate Optimization',
+            'Email & SMS Retention Marketing',
         ],
     }
 
@@ -32,7 +32,7 @@ export function WebsiteJsonLd() {
     const jsonLd = {
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: 'Speedocode Systems',
+        name: 'Growtix by Speedocode Systems',
         url: 'https://speedocodesystems.online',
         potentialAction: {
             '@type': 'SearchAction',
@@ -53,50 +53,42 @@ export function LocalBusinessJsonLd() {
     const jsonLd = {
         '@context': 'https://schema.org',
         '@type': 'ProfessionalService',
-        name: 'Speedocode Systems',
+        name: 'Growtix by Speedocode Systems',
         url: 'https://speedocodesystems.online',
         email: 'speedocode.systems@gmail.com',
         priceRange: '$$',
         image: 'https://speedocodesystems.online/favicon.svg',
-        description: 'Premium software development services including websites, mobile apps, automation, and blockchain solutions.',
+        description: 'Shopify Growth Operators — full-funnel growth engine for ecommerce brands. Meta Ads, Google Ads, CRO, email marketing, and retention strategy.',
         areaServed: {
             '@type': 'Place',
-            name: 'Worldwide',
+            name: 'India',
         },
         hasOfferCatalog: {
             '@type': 'OfferCatalog',
-            name: 'Software Development Services',
+            name: 'Shopify Growth Services',
             itemListElement: [
                 {
                     '@type': 'Offer',
                     itemOffered: {
                         '@type': 'Service',
-                        name: 'Website Development',
-                        description: 'Custom website development with modern technologies',
+                        name: 'Acquisition (Ads Management)',
+                        description: 'Meta Ads, Google Ads, creative testing, and audience building for Shopify stores',
                     },
                 },
                 {
                     '@type': 'Offer',
                     itemOffered: {
                         '@type': 'Service',
-                        name: 'Mobile App Development',
-                        description: 'iOS and Android mobile application development',
+                        name: 'Conversion Rate Optimization',
+                        description: 'Landing pages, product page optimization, AOV optimization, checkout flow improvement',
                     },
                 },
                 {
                     '@type': 'Offer',
                     itemOffered: {
                         '@type': 'Service',
-                        name: 'Business Automation',
-                        description: 'Workflow automation and process optimization',
-                    },
-                },
-                {
-                    '@type': 'Offer',
-                    itemOffered: {
-                        '@type': 'Service',
-                        name: 'Blockchain Development',
-                        description: 'Smart contracts and decentralized applications',
+                        name: 'Retention Marketing',
+                        description: 'Klaviyo email flows, SMS marketing, repeat purchase strategy, loyalty programs',
                     },
                 },
             ],

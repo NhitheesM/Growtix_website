@@ -20,27 +20,29 @@ const baseUrl = "https://speedocodesystems.online";
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: "Speedocode Systems | Modern Software Solutions",
-    template: "%s | Speedocode Systems",
+    default: "Growtix by Speedocode Systems | Shopify Growth Operators — Scale from ₹1L to ₹10L+/Month",
+    template: "%s | Growtix",
   },
-  description: "We build premium software solutions that transform businesses. Custom websites, mobile apps, business automation, and blockchain development services.",
+  description: "Shopify Growth Operators — We build and operate your entire growth engine. Ads, CRO, and retention systems that scale your Shopify store profitably from ₹1L to ₹10L+/month.",
   keywords: [
-    "software development",
-    "web development",
-    "mobile app development",
-    "business automation",
-    "blockchain development",
-    "custom software",
-    "React development",
-    "Next.js development",
-    "iOS app development",
-    "Android app development",
-    "workflow automation",
-    "smart contracts",
-    "digital transformation",
-    "software agency",
+    "shopify growth agency",
+    "shopify scaling",
+    "ecommerce growth operator",
+    "shopify ads management",
+    "ROAS optimization",
+    "shopify CRO",
+    "conversion rate optimization shopify",
+    "shopify email marketing",
+    "klaviyo flows",
+    "shopify retention marketing",
+    "meta ads shopify",
+    "google ads ecommerce",
+    "shopify revenue growth",
+    "ecommerce growth partner",
+    "D2C brand scaling",
+    "shopify store optimization",
   ],
-  authors: [{ name: "Speedocode Systems" }],
+  authors: [{ name: "Growtix by Speedocode Systems" }],
   creator: "Speedocode Systems",
   publisher: "Speedocode Systems",
   icons: {
@@ -50,25 +52,25 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
   openGraph: {
     type: "website",
-    locale: "en_US",
+    locale: "en_IN",
     url: baseUrl,
-    siteName: "Speedocode Systems",
-    title: "Speedocode Systems | Modern Software Solutions",
-    description: "We build premium software solutions that transform businesses. Websites, Mobile Apps, Automation, and Blockchain development.",
+    siteName: "Growtix",
+    title: "Growtix by Speedocode Systems | Shopify Growth Operators — Scale from ₹1L to ₹10L+/Month",
+    description: "We build and operate full-funnel growth engines for Shopify brands. Ads + CRO + Retention. Book a free Growth Audit.",
     images: [
       {
-        url: "/og-image.svg",
+        url: "/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "Speedocode Systems - Modern Software Solutions",
+        alt: "Growtix - Shopify Growth Operators",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Speedocode Systems | Modern Software Solutions",
-    description: "We build premium software solutions that transform businesses.",
-    images: ["/og-image.svg"],
+    title: "Growtix | Shopify Growth Operators — Scale Profitably",
+    description: "Full-funnel Shopify growth engine: Ads, CRO, Retention. Book a free Growth Audit.",
+    images: ["/twitter-image.png"],
   },
   robots: {
     index: true,
@@ -84,7 +86,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: baseUrl,
   },
-  category: "technology",
+  category: "ecommerce",
 };
 
 export default function RootLayout({
@@ -93,7 +95,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en">
       <head>
         <OrganizationJsonLd />
         <WebsiteJsonLd />
