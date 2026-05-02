@@ -10,7 +10,6 @@ const transformations = [
         problemDetail: "You're pouring money into Meta & Google Ads, but ROAS is below 2x. Every month is a gamble.",
         solution: "Profitable Ads",
         solutionDetail: "Profitable ad systems with creative testing, audience building, and full-funnel tracking. 3x–5x ROAS consistently.",
-        icon: "💸",
         metricBefore: "1.2x",
         metricAfter: "4.1x",
         metricLabel: "ROAS",
@@ -20,7 +19,6 @@ const transformations = [
         problemDetail: "Visitors browse and bounce. Product pages aren't converting — you're paying for traffic you can't keep.",
         solution: "Optimised Funnel",
         solutionDetail: "Product page redesigns, AOV optimisation, checkout flow rebuilt to convert. Every ₹ of traffic earns its keep.",
-        icon: "👻",
         metricBefore: "0.7%",
         metricAfter: "2.8%",
         metricLabel: "Conv. Rate",
@@ -30,7 +28,6 @@ const transformations = [
         problemDetail: "Customers buy once and never return. No email flows, no SMS, no loyalty — margins destroyed by CAC.",
         solution: "Repeat Revenue",
         solutionDetail: "Klaviyo flows, SMS campaigns, post-purchase sequences, and loyalty programs that turn buyers into regulars.",
-        icon: "🔄",
         metricBefore: "4%",
         metricAfter: "38%",
         metricLabel: "Repeat Rate",
@@ -40,7 +37,6 @@ const transformations = [
         problemDetail: "Every time you increase ad spend, margins shrink. Scaling feels like spending more to lose more.",
         solution: "Predictable Growth",
         solutionDetail: "A full-funnel growth engine that scales profitably — ad spend up, margins up, revenue predictable month-over-month.",
-        icon: "📉",
         metricBefore: "₹1.8L",
         metricAfter: "₹7.2L",
         metricLabel: "Monthly Rev",
@@ -139,7 +135,6 @@ function BeforePanel({ inView, active, setActive }: {
                         animate={inView ? { opacity: 1, y: 0 } : {}}
                         transition={{ delay: 0.3 + i * 0.1 }}>
                         <div className="flex items-start gap-3">
-                            <span className="text-base mt-0.5">{t.icon}</span>
                             <div className="flex-1 min-w-0">
                                 <div className="flex items-center gap-2 mb-0.5">
                                     <span className="text-[10px] font-bold" style={{ color: "#F87171" }}>✕</span>
